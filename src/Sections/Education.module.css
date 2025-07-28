@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin-top: 150px;
+}
+
+.head {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+    font-Weight: 700;
+    color: #000000;
+    letter-spacing: 2px;
+}
+/* .icon {
+  margin: auto;
+  background-color: #4D2CFF;
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  text-decoration: none;
+  font-size: 18px;
+} */
+
+.flex {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.box {
+    background-color: #F4F4F4;
+    border-radius: 20px;
+    padding: 25px;
+    width: 35%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border-right: 3px solid #4D2CFF;
+    border-bottom: 3px solid #4D2CFF;
+}
+
+.box:hover {
+    border-left: 3px solid #4D2CFF;
+    border-top: 3px solid #4D2CFF;
+    border-bottom: none;
+    border-right: none;
+}
+
+.degree {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+    padding: 6px;
+}
+
+.class {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: center;
+    padding: 6px;
+    color: #666;
+}
+
+@media (max-width: 1024px) {
+    .flex {
+        display: block;
+    }
+
+    .box {
+        width: 70%;
+        margin: auto;
+        margin-top: 35px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .head {
+        font-size: 30px;
+        font-Weight: 600;
+    }
+
+    .box {
+        width: 90%;
+    }
+
+    .degree {
+        font-weight: 600;
+        font-size: 20px;
+    }
+}
