@@ -56,7 +56,6 @@
 .links a:hover {
   color: #4D2CFF;
   text-transform: capitalize;
-
 }
 
 hr {
@@ -75,16 +74,21 @@ hr {
 @media (min-width: 320px) and (max-width: 600px) {
   .head {
     font-size: 30px;
-    font-Weight: 600;
+    font-Weight: 700;
   }
-  .content{
+
+  .content {
     margin-top: 8px;
-        font-size: 0.95rem;
+    font-size: 0.95rem;
   }
-  .links{
-  margin-top: 20px;
+
+  .links {
+    margin-top: 20px;
   }
-  .links a{
-    margin-top: 15px;font-size: 0.95rem;
+
+  .links a {
+    font-size: 0.95rem;
+    margin: 7px 15px;
+    display: inline-block;
   }
 }
