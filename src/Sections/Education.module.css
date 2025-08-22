@@ -16,6 +16,7 @@
     color: #000000;
     letter-spacing: 2px;
 }
+
 /* .icon {
   margin: auto;
   background-color: #4D2CFF;
@@ -85,7 +86,7 @@
 @media (max-width: 480px) {
     .head {
         font-size: 30px;
-        font-Weight: 600;
+        font-Weight: 700;
     }
 
     .box {

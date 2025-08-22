@@ -27,20 +27,24 @@
   margin-top: 100px;
   gap: 30px;
 }
-img{
+
+img {
   width: 100%;
   height: 100%;
 }
-.image img{
+
+.image img {
   width: 250px;
   height: 250px;
   border-radius: 50%;
   border: 7px solid #f4f4f4;
 }
-.image img:hover{
+
+.image img:hover {
   transition: all 0.5s ease-in-out;
   transform: translateY(-5px);
 }
+
 .socialicons {
   display: flex;
   gap: 15px;
@@ -133,25 +137,31 @@ img{
     font-size: 16px;
     letter-spacing: normal;
   }
-  .content{
+
+  .content {
     letter-spacing: normal;
     font-size: 1.10rem;
   }
-  .socialicons{
+
+  .socialicons {
     margin-top: 44px;
   }
+
   .image {
     width: 200px;
     height: 200px;
   }
-  .left{
+
+  .left {
     gap: 20px;
     margin-top: 80px;
   }
-  .rigth{
+
+  .rigth {
     margin-top: 100px;
   }
-  .btn a{
+
+  .btn a {
     margin-top: 60px;
     margin-left: 55px;
     letter-spacing: normal;
@@ -160,26 +170,32 @@ img{
   }
 
 }
-@media (min-width: 320px) and (max-width: 600px){
-  .flex{
+
+@media (min-width: 320px) and (max-width: 600px) {
+  .flex {
     display: block;
   }
-  .left{
-    margin:auto;
+
+  .left {
+    margin: auto;
   }
-  .image{
+
+  .image {
     margin-top: 70px;
     margin-right: 55px;
   }
+
   .head {
-        font-size: 40px;
-        font-Weight: 600;
-    }
-    .rigth{
-      margin-top: 50px;
-      text-align: center;
-    }
-    .top {
+    font-size: 40px;
+    font-Weight: 700;
+  }
+
+  .rigth {
+    margin-top: 50px;
+    text-align: center;
+  }
+
+  .top {
     font-size: 30px;
     font-Weight: 600;
   }
@@ -188,16 +204,19 @@ img{
     font-size: 14px;
     letter-spacing: normal;
   }
-  .content{
+
+  .content {
     margin-top: 20px;
     letter-spacing: normal;
     font-size: 1rem;
   }
-  .socialicons{
+
+  .socialicons {
     margin-top: 30px;
     justify-content: center;
   }
-  .btn a{
+
+  .btn a {
     margin-top: 60px;
     margin-left: auto;
     letter-spacing: normal;

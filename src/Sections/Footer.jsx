@@ -11,13 +11,13 @@ const Footer = () => {
             <div className={style.content}>FullStack Developer | React Developer | Tech Enthusiast</div>
           </div>
           <div className={style.links}>
-            <Link to="home" smooth={true} offset={-100} duration={500}>Home</Link>
-            <Link to="education" smooth={true} offset={-100} duration={500}>Education</Link>
-            <Link to="experience" smooth={true} offset={-100} duration={500}>Experince</Link>
-            <Link to="skills" smooth={true} offset={-100} duration={500}>Skills</Link>
-            <Link to="project" smooth={true} offset={-100} duration={500}>Project</Link>
-            <Link to="about" smooth={true} offset={-100} duration={500}>About</Link>
-            <Link to="contact" smooth={true} offset={-100} duration={500}>Contact</Link>
+            <Link to="home" className={style.endlink} smooth={true} offset={-100} duration={500}>Home</Link>
+            <Link to="education" className={style.endlink}  smooth={true} offset={-100} duration={500}>Education</Link>
+            <Link to="experience" className={style.endlink}  smooth={true} offset={-100} duration={500}>Experince</Link>
+            <Link to="skills" className={style.endlink}  smooth={true} offset={-100} duration={500}>Skills</Link>
+            <Link to="project" className={style.endlink}  smooth={true} offset={-100} duration={500}>Project</Link>
+            <Link to="about" className={style.endlink}  smooth={true} offset={-100} duration={500}>About</Link>
+            <Link to="contact" className={style.endlink}  smooth={true} offset={-100} duration={500}>Contact</Link>
           </div>
         </div>
         <hr />
