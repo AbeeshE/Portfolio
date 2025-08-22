@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/Portfolio/static/css/main.5fc27fff.css",
+    "main.js": "/Portfolio/static/js/main.1cdd629b.js",
+    "static/js/453.260cc3ed.chunk.js": "/Portfolio/static/js/453.260cc3ed.chunk.js",
+    "static/media/Abee logo.jpg": "/Portfolio/static/media/Abee logo.15469a82c57e7bc191f7.jpg",
+    "static/media/spring-boot.png": "/Portfolio/static/media/spring-boot.ee1c00e4fa9f95e9a652.png",
+    "static/media/react-icon.png": "/Portfolio/static/media/react-icon.bafc2a1dcbb5c8d3aefc.png",
+    "static/media/Abeesh_Full_Stack.pdf": "/Portfolio/static/media/Abeesh_Full_Stack.5906e2a2a989ee48aa0b.pdf",
+    "static/media/boot-strap.png": "/Portfolio/static/media/boot-strap.47e559de98cdbaca2098.png",
+    "static/media/mysql.png": "/Portfolio/static/media/mysql.7d8d571e5629923eaf74.png",
+    "static/media/java.png": "/Portfolio/static/media/java.f5dd86c3ef6ef3f85acf.png",
+    "static/media/java-script.png": "/Portfolio/static/media/java-script.78206ba65e01c7d57080.png",
+    "static/media/css-icon.png": "/Portfolio/static/media/css-icon.463e319bad8e0edf1ef7.png",
+    "static/media/github.png": "/Portfolio/static/media/github.82b7b4c7d9c001a59f8c.png",
+    "static/media/logo.svg": "/Portfolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Portfolio/index.html",
+    "main.5fc27fff.css.map": "/Portfolio/static/css/main.5fc27fff.css.map",
+    "main.1cdd629b.js.map": "/Portfolio/static/js/main.1cdd629b.js.map",
+    "453.260cc3ed.chunk.js.map": "/Portfolio/static/js/453.260cc3ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5fc27fff.css",
+    "static/js/main.1cdd629b.js"
+  ]
+}
